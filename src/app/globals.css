@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0d140d;
+  --color-foreground: #f4ecd9;
+  --color-primary: #b59c6d;
+  --color-primary-dark: #8b7447;
+  --color-primary-light: #ddcca6;
+  --color-surface: #162118;
+  --color-surface-soft: #203024;
+  --color-muted: #c5b898;
+
+  --font-sans: "Aptos", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+  --font-heading: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    radial-gradient(circle at 12% 0%, rgba(181, 156, 109, 0.12), transparent 26%),
+    radial-gradient(circle at 80% 14%, rgba(78, 105, 69, 0.2), transparent 26%),
+    linear-gradient(180deg, #162118 0%, #0d140d 44%, #091009 100%);
+  background-size: 120px 120px, auto, auto, auto;
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: rgba(181, 156, 109, 0.32);
+  color: var(--color-foreground);
+}
